@@ -1,0 +1,222 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Контейнер списка */
+.todo-list {
+  max-width: 520px;
+  margin: 24px auto;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/* Заголовок */
+.todo-list__title {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Список */
+.todo-list__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Элемент */
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+.todo-item + .todo-item {
+  margin-top: 8px;
+  border-top: 1px dashed #eee;
+  padding-top: 16px;
+}
+
+.todo-item:hover {
+  background: #f9fafb;
+}
+
+/* Чекбокс и текст */
+.todo-item__checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #2563eb;
+}
+
+.todo-item__text {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.todo-item--done .todo-item__text {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+/* Кнопка удаления */
+.todo-item__remove {
+  border: 0;
+  background: #ef4444;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.2s ease, transform 0.05s ease;
+}
+
+.todo-item__remove:hover {
+  background: #dc2626;
+}
+
+.todo-item__remove:active {
+  transform: translateY(1px);
+}
+
+/* Поле ввода и кнопка добавления */
+.todo-list__controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.todo-list__input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.todo-list__input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
+
+.todo-list__add {
+  padding: 10px 14px;
+  border: 0;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.05s ease;
+}
+
+.todo-list__add:hover {
+  background: #1e40af;
+}
+
+.todo-list__add:active {
+  transform: translateY(1px);
+}
+
+.edit-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.edit-input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.task-text {
+  flex: 1;
+  cursor: pointer;
+}
+
+.iconContainer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.edit-icon, .delete-icon {
+  cursor: pointer;
+  font-size: 24px;
+  transition: color 0.2s, transform 0.1s ease-in-out;
+}
+
+.edit-icon:hover {
+  color: #007bff;
+  transform: scale(1.06);
+}
+
+.delete-icon:hover {
+  color: #dc3545;
+  transform: scale(1.06);
+}
+
+.save-icon:hover {
+  color: #28a745;
+  transform: scale(1.06);
+}
+
+.cancel-icon:hover {
+  color: #6c757d;
+  transform: scale(1.06);
+}
