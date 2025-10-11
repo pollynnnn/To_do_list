@@ -1,0 +1,70 @@
+:root {
+  font-family: 'Montserrat Alternates', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #213547;
+  background-color: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  outline: none;
+  box-shadow: none;
+}
+
+button:focus {
+  outline: none;
+}
+
+a {
+  font-weight: 500;
+  color: inherit;
+  text-decoration: inherit;
+}
+a:hover { color: inherit; }
+
+body {
+  margin: 0;
+  min-width: 0; /* сброс антиадаптивного ограничения */
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden; /* убираем горизонтальный скролл */
+  background: #fff;
+}
+
+#root { width: 100%; }
+
+img, video, canvas { max-width: 100%; height: auto; display: block; }
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #ffffff; /* белые кнопки по умолчанию */
+  color: #213547;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  a:hover { color: #747bff; }
+  button { background-color: #f9f9f9; }
+}
